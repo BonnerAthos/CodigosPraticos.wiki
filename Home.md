@@ -25,7 +25,7 @@
 
 
 
-# Lendo arquivos 
+# Lendo conteúdo de arquivos 
 
 1. >  public static void main(String[] args) { 
 1. >          File caminhoArquivos = new File("C:\\conteudo.txt");
